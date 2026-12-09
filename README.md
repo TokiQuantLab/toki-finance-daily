@@ -1,94 +1,90 @@
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/readme-hero-mobile.svg">
-  <img src="./assets/readme-hero.svg" alt="Toki Finance Daily / 财经日报 — Agent Skills + Python" width="100%">
-</picture>
+<p align="center">
+  <img src="./toki_finance_daily/assets/logo.png" alt="TokiQuantLab" width="68">
+</p>
 
-**Toki Finance Daily** by [TokiQuantLab](https://github.com/TokiQuantLab) is an open-source AI financial daily briefing workflow. Agent Skills and Python turn financial news, economic calendars and market data into Chinese daily posters and a research website.
+<h1 align="center">Toki Finance Daily · 财经日报</h1>
 
-**Toki Finance Daily** 是 [TokiQuantLab](https://github.com/TokiQuantLab) 的开源 AI 财经日报项目。结合 Agent Skills 与 Python，整理财经新闻、财经日历和市场数据，生成中文日报长图与完整研究网页。
+<p align="center"><strong>简体中文</strong> · <a href="./README_EN.md" lang="en">English</a></p>
 
-The default focus is **gold (XAUUSD), WTI oil (USOIL), Bitcoin (BTCUSD), and Nasdaq 100 (NAS100)**, alongside important macroeconomic, policy, and market developments.
+<p align="center"><strong>把当天的财经新闻、经济日历和市场数据整理成一份可追溯的日报</strong></p>
 
-默认关注**黄金、原油、比特币和纳指100**，同时覆盖重要宏观、政策与市场变化，按当天信息的重要性选择内容。
+<p align="center">
+  <a href="#在线体验">在线体验</a> ·
+  <a href="#日报与研究网页">成果展示</a> ·
+  <a href="#安装与快速上手">安装与快速上手</a> ·
+  <a href="#每日使用">每日使用</a> ·
+  <a href="#数据与配置">数据与配置</a> ·
+  <a href="#联系作者">联系作者</a>
+</p>
 
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/readme-showcase-mobile.svg">
-  <img src="./assets/readme-showcase.svg" alt="Sample output / 成果示例 — 财经日报长图与完整研究网页" width="100%">
-</picture>
+Toki Finance Daily 是 TokiQuantLab 的开源 AI 财经日报工作流。它把新闻、经济日历和市场技术数据整理成**中文日报长图**与**研究网页**。盘前可以先用长图看重要事件，再打开网页沿着来源链接核对细节。
 
-## Output / 生成什么
+默认观察黄金（XAUUSD）、WTI 原油（USOIL）、比特币（BTCUSD）和纳指 100（NAS100），同时关注会影响市场定价的宏观、政策和经济数据。
 
-- **Daily poster / 日报长图：** Selected news, market analysis, and upcoming events. 重点新闻、市场解读与近期安排，提供完整长图、手机版和封面。
-- **Research site / 研究网页：** The collected news, economic calendar, and technical data with source links. 保留完整已采资讯、财经日历、技术数据与来源链接，支持搜索、筛选和手机阅读。
+<p align="center">
+  <a href="./assets/readme-showcase.svg">
+    <picture>
+      <source media="(max-width: 600px)" srcset="./assets/readme-showcase-mobile.svg">
+      <img src="./assets/readme-showcase.svg" alt="财经日报的真实输出示例，包含中文日报长图和研究网页" width="100%">
+    </picture>
+  </a>
+  <br><sub>实际输出示例。同一份日报同时提供长图和研究网页，点击图片可以放大。</sub>
+</p>
 
-## Try it / 在线体验
+## 在线体验
 
-[Open the live daily / 查看在线日报](https://daily.tokiquantlab.com)
+直接打开网页版查看已发布的日报、财经日历和四品种技术观察。 [查看在线日报](https://daily.tokiquantlab.com)
 
-## Install in Codex / 安装到 Codex
+## 日报与研究网页
 
-Requires Python 3.10+. Send the following prompt to Codex to install directly from this repository.
+- **日报长图**整理重要新闻、市场解读和近期事件，便于快速阅读或分享。项目生成完整版长图、手机版和封面。
+- **研究网页**保留当期采集的新闻、财经日历、技术指标和来源链接。可以筛选条目，按品种查看多周期评级、指标、均线和枢轴点。
 
-需要 Python 3.10+。将下面的提示词发给 Codex，让它从 GitHub 完成安装：
+例如，长图提到一项美国经济数据时，可以在研究网页打开相应的日历条目，查看公布时间和来源，再对照黄金与纳指 100 的技术数据。
+
+## 安装与快速上手
+
+项目需要 **Python 3.10+**。技术数据采集与图片渲染使用 Playwright Chromium。首次安装可以把下面这段话发给 Codex。
 
 ```text
-请从 https://github.com/TokiQuantLab/toki-finance-daily 安装 toki-finance-daily。克隆完整仓库到当前工作目录，已有同一仓库则复用；在仓库内创建或复用 .venv，安装本项目及 poster 可选依赖、Playwright Chromium。将 skills/toki-finance-daily 以符号链接注册到 ~/.agents/skills/toki-finance-daily，已有有效安装则复用。验证 skills/toki-finance-daily/scripts/daily.py 的 --help 入口，并告诉我项目与 Skill 的安装位置。
+请从 https://github.com/TokiQuantLab/toki-finance-daily 安装 toki-finance-daily。
+克隆完整仓库到当前工作目录，已有同一仓库则复用。
+创建或复用仓库里的 .venv，安装项目及 poster 可选依赖，并安装 Playwright Chromium。
+为 skills/toki-finance-daily 创建符号链接 ~/.agents/skills/toki-finance-daily，已有有效安装则复用。
+验证 skills/toki-finance-daily/scripts/daily.py 的 --help 入口，并告诉我仓库与 Skill 的位置。
 ```
 
-<details>
-<summary>English installation prompt</summary>
-
-```text
-Install toki-finance-daily from https://github.com/TokiQuantLab/toki-finance-daily. Clone the complete repository into the current workspace, or reuse an existing checkout of the same repository. Create or reuse its .venv, install the project with the poster extra and Playwright Chromium. Register skills/toki-finance-daily as a symlink at ~/.agents/skills/toki-finance-daily, reusing a valid existing installation. Verify the --help entry point of skills/toki-finance-daily/scripts/daily.py and report the project and Skill locations.
-```
-
-</details>
-
-## Daily use / 每天使用
+## 每日使用
 
 ```text
 $toki-finance-daily 请按北京时间生成今天的财经日报
 ```
 
-The Skill collects fresh data, drafts with your current AI agent, generates the images, and refreshes the local research site. No separate model API key is needed for this workflow.
+Skill 采集资料，由当前 AI 会话整理中文成稿，再按项目版式生成图片和网页。这一流程无需单独配置模型 API 密钥。
 
-Skill 会采集资料、整理成稿、生成图片并更新本地研究网页，沿用现有版式。使用当前 AI 写稿，无需另配模型 API 密钥。
+- **图片**保存在 `artifacts/live/`，包括 `poster.png`、`poster-mobile.png` 和 `poster-cover.png`。
+- **网页**保存在 `artifacts/site/index.html`。生成后项目会启动预览，可以[打开本地研究网页](http://127.0.0.1:8785/)。
 
-四品种技术采集使用普通可见 Chromium，需要可用的桌面会话。每个品种读取六个免费周期的独立评级与指标、均线和枢轴点；实际覆盖不足时停止交付和发布，保留上一份成果。
-
-Results are saved in / 成果保存于：
-
-- `artifacts/live/` — `poster.png`, `poster-mobile.png`, `poster-cover.png`
-- `artifacts/site/index.html` — Research site / 研究网页
-
-After generation, the Skill starts the local preview at `http://127.0.0.1:8785/`. If needed, start it from the repository directory with Python 3:
-
-生成后，Skill 会启动本地预览。若未启动，在仓库根目录运行：
+也可以在项目目录手动启动预览。
 
 ```bash
 python3 -m http.server 8785 --bind 127.0.0.1 --directory artifacts/site
 ```
 
-[Open local site / 打开本地网页](http://127.0.0.1:8785/)
+## 数据与配置
 
-## Jin10 data / 金十数据
+- **技术数据**由普通可见 Chromium 读取，需要可用的桌面会话。四个默认品种分别核对六个周期的综合评级、指标、均线和枢轴点。覆盖不足时保留上一份成功生成的输出。
+- **金十数据**的新闻、财经日历与报价需要个人 Token，可通过环境变量 `JIN10_MCP_TOKEN` 配置。 [金十官方接入说明](https://mcp.jin10.com/app/doc.html)
+- **调整关注品种**时，让 Codex 同步更新[数据源配置](config/sources.json)、[Skill](skills/toki-finance-daily)和在线观察台的品种设置。
 
-For Jin10 news, calendar, and quotes, obtain your own Token from the [official setup guide / 官方接入指南](https://mcp.jin10.com/app/doc.html), then set `JIN10_MCP_TOKEN` in your environment.
+## 联系作者
 
-金十快讯、财经日历与报价需要自己的 Token，按官方指南申请后配置为环境变量 `JIN10_MCP_TOKEN`。
+我是 **Toki**，TokiQuantLab 的创建者。欢迎扫码交流日报内容、数据覆盖和使用体验，也欢迎联系我洽谈产品体验、品牌或内容合作。
 
-**MCP endpoint / 服务地址：** [https://mcp.jin10.com/mcp](https://mcp.jin10.com/mcp)
+<p><a href="https://raw.githubusercontent.com/TokiQuantLab/TokiQuantLab/main/assets/wechat-qr.png"><img src="https://raw.githubusercontent.com/TokiQuantLab/TokiQuantLab/main/assets/wechat-qr.png" alt="TokiQuantLab 作者微信二维码，点击查看原图" width="220"></a></p>
 
-## Customize / 调整关注范围
+其他联系方式见 [TokiQuantLab GitHub 主页](https://github.com/TokiQuantLab)。
 
-To follow other assets, ask your agent to update the [source configuration](config/sources.json), [Skill](skills/toki-finance-daily/SKILL.md), and online observation settings together.
+## 其他项目
 
-关注其他品种时，让 AI 同步调整数据源配置、Skill 与在线观察台的品种设置。
-
-## More from TokiQuantLab / 其他项目
-
-- [TokiQuantLab EA · MT5 交易助手](https://github.com/TokiQuantLab/toki-mt5-trading-assistant) — An MT5 workspace for charting, batch orders, hedging, and risk management, with a demo-account edition. 在 MT5 图表上绘图、分批挂单、锁仓和管理风险，提供模拟账户体验版。
-
-Browse [TokiQuantLab on GitHub](https://github.com/TokiQuantLab) for projects on financial markets, AI, and quantitative tools.
-
-在 [TokiQuantLab GitHub 主页](https://github.com/TokiQuantLab)查看其他金融市场、AI 与量化工具项目。
+- [TokiQuantLab EA · MT5 交易助手](https://github.com/TokiQuantLab/toki-mt5-trading-assistant) — 在 MT5 图表上绘图、分批挂单、锁仓和管理仓位，提供对冲模式模拟账户体验版。
