@@ -17,7 +17,7 @@
   <a href="#contact">Contact</a>
 </p>
 
-Toki Finance Daily is an open-source AI financial briefing workflow from TokiQuantLab. It turns news, economic calendars, and technical data into a **Chinese-language daily infographic** and a **research site**. Read the infographic before a session to catch up on key events, then follow the source links on the site to check the details.
+Toki Finance Daily is an open-source **AI market briefing workflow** by TokiQuantLab. Built with Python and Agent Skills, it turns financial news, economic calendars, and market technical data into a **Chinese-language daily infographic** and a **research website with source links**. Read the infographic before a session, then use the website to check the source and context of each event.
 
 The default watchlist covers gold (XAUUSD), WTI crude oil (USOIL), Bitcoin (BTCUSD), and the Nasdaq 100 (NAS100), along with macroeconomic releases and policy developments that can move those markets.
 
