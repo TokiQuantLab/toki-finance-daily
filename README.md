@@ -84,3 +84,11 @@ For Jin10 news, calendar, and quotes, obtain your own Token from the [official s
 To follow other assets, ask your agent to update the [source configuration](config/sources.json), [Skill](skills/toki-finance-daily/SKILL.md), and online observation settings together.
 
 关注其他品种时，让 AI 同步调整数据源配置、Skill 与在线观察台的品种设置。
+
+## More from TokiQuantLab / 其他项目
+
+- [TokiQuantLab EA · MT5 交易助手](https://github.com/TokiQuantLab/toki-mt5-trading-assistant) — An MT5 workspace for charting, batch orders, hedging, and risk management, with a demo-account edition. 在 MT5 图表上绘图、分批挂单、锁仓和管理风险，提供模拟账户体验版。
+
+Browse [TokiQuantLab on GitHub](https://github.com/TokiQuantLab) for projects on financial markets, AI, and quantitative tools.
+
+在 [TokiQuantLab GitHub 主页](https://github.com/TokiQuantLab)查看其他金融市场、AI 与量化工具项目。
