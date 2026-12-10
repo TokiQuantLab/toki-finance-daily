@@ -81,6 +81,8 @@ python3 -m http.server 8785 --bind 127.0.0.1 --directory artifacts/site
 
 我是 **Toki**，TokiQuantLab 的创建者。欢迎扫码交流日报内容、数据覆盖和使用体验，也欢迎联系我洽谈产品体验、品牌或内容合作。
 
+**邮箱** · [toki.lai@outlook.com](mailto:toki.lai@outlook.com)
+
 <p><a href="https://raw.githubusercontent.com/TokiQuantLab/TokiQuantLab/main/assets/wechat-qr.png"><img src="https://raw.githubusercontent.com/TokiQuantLab/TokiQuantLab/main/assets/wechat-qr.png" alt="TokiQuantLab 作者微信二维码，点击查看原图" width="220"></a></p>
 
 其他联系方式见 [TokiQuantLab GitHub 主页](https://github.com/TokiQuantLab)。
