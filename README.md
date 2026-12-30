@@ -14,7 +14,8 @@
   <a href="#安装与快速上手">安装与快速上手</a> ·
   <a href="#每日使用">每日使用</a> ·
   <a href="#数据与配置">数据与配置</a> ·
-  <a href="#联系作者">联系作者</a>
+  <a href="#联系作者">联系作者</a> ·
+  <a href="#关注-tokiquantlab">关注我</a>
 </p>
 
 Toki Finance Daily 是 TokiQuantLab 的开源 **AI 财经日报工作流**，使用 Python 与 Agent Skills，把财经新闻、经济日历和市场技术数据整理成**中文日报长图**与**附来源链接的研究网页**。盘前可以先看长图，再到网页核对事件和出处。
@@ -91,3 +92,29 @@ python3 -m http.server 8785 --bind 127.0.0.1 --directory artifacts/site
 
 - [TokiQuantLab EA · MT5 交易助手](https://github.com/TokiQuantLab/toki-mt5-trading-assistant) — 在 MT5 图表上绘图、分批挂单、锁仓和管理仓位，提供对冲模式模拟账户体验版。
 - [Toki Digital Human Studio · 数字人工作室](https://github.com/TokiQuantLab/toki-digital-human) — 把日报解读写成口播稿，复用自己的声音和出镜视频，在本地生成 WAV 配音或 MP4 视频。
+
+## 关注 TokiQuantLab
+
+<p align="center">
+  <a href="https://x.com/TokiQuantLab" title="X · TokiQuantLab"><img src="https://raw.githubusercontent.com/TokiQuantLab/TokiQuantLab/main/assets/social/x.svg" alt="X" align="middle" width="42" height="56"></a><!--
+  --><a href="https://www.youtube.com/channel/UCK9r6sMiiBGEtDs6uxThi6Q/" title="YouTube · TokiQuantLab"><img src="https://raw.githubusercontent.com/TokiQuantLab/TokiQuantLab/main/assets/social/youtube.svg" alt="YouTube" align="middle" width="42" height="56"></a><!--
+  --><a href="https://space.bilibili.com/3747569207347394" title="哔哩哔哩 · TokiQuantLab"><img src="https://raw.githubusercontent.com/TokiQuantLab/TokiQuantLab/main/assets/social/bilibili.svg" alt="哔哩哔哩" align="middle" width="42" height="56"></a><!--
+  --><a href="https://www.douyin.com/user/MS4wLjABAAAAow_MNvMKcLRH-HYJAa6gq2dOIw-Liuk1AJFRV6nOzZA" title="抖音 · TokiQuantLab"><img src="https://raw.githubusercontent.com/TokiQuantLab/TokiQuantLab/main/assets/social/douyin.svg" alt="抖音" align="middle" width="42" height="56"></a><!--
+  --><a href="https://www.xiaohongshu.com/user/profile/6ac60af20000000013031001" title="小红书 · TokiQuantLab"><img src="https://raw.githubusercontent.com/TokiQuantLab/TokiQuantLab/main/assets/social/xiaohongshu.svg" alt="小红书" align="middle" width="42" height="56"></a><!--
+  --><a href="https://raw.githubusercontent.com/TokiQuantLab/TokiQuantLab/main/assets/social/weixin-video.jpg" title="视频号 · 微信扫码关注"><img src="https://raw.githubusercontent.com/TokiQuantLab/TokiQuantLab/main/assets/social/channels.svg" alt="视频号" align="middle" width="42" height="56"></a>&#8288;<!--
+  --><a href="https://raw.githubusercontent.com/TokiQuantLab/TokiQuantLab/main/assets/social/weixin-official.jpg" title="微信公众号 · 微信扫码关注"><img src="https://raw.githubusercontent.com/TokiQuantLab/TokiQuantLab/main/assets/social/weixin.svg" alt="微信公众号" align="middle" width="42" height="56"></a><!--
+  --><a href="https://weibo.com/u/9160987478" title="微博 · TokiQuantLab"><img src="https://raw.githubusercontent.com/TokiQuantLab/TokiQuantLab/main/assets/social/weibo.svg" alt="微博" align="middle" width="42" height="56"></a><!--
+  --><a href="https://www.zhihu.com/people/zhicdn9do2q" title="知乎 · TokiQuantLab"><img src="https://raw.githubusercontent.com/TokiQuantLab/TokiQuantLab/main/assets/social/zhihu.svg" alt="知乎" align="middle" width="42" height="56"></a>&#8288;<!--
+  --><a href="https://www.kuaishou.com/profile/3x9zh9ybd2se929" title="快手 · TokiQuantLab"><img src="https://raw.githubusercontent.com/TokiQuantLab/TokiQuantLab/main/assets/social/kuaishou.svg" alt="快手" align="middle" width="42" height="56"></a><!--
+  --><a href="https://www.toutiao.com/c/user/1958695689532571/" title="今日头条 · TokiQuantLab"><img src="https://raw.githubusercontent.com/TokiQuantLab/TokiQuantLab/main/assets/social/toutiao.svg" alt="今日头条" align="middle" width="42" height="56"></a>&#8288;<!--
+  --><a href="https://author.baidu.com/home?app_id=1878384603898302" title="百家号 · TokiQuantLab"><img src="https://raw.githubusercontent.com/TokiQuantLab/TokiQuantLab/main/assets/social/baijiahao.svg" alt="百家号" align="middle" width="42" height="56"></a>&#8288;<!--
+  --><a href="https://blog.csdn.net/TokiQuantLab" title="CSDN · TokiQuantLab"><img src="https://raw.githubusercontent.com/TokiQuantLab/TokiQuantLab/main/assets/social/csdn.svg" alt="CSDN" align="middle" width="42" height="56"></a><!--
+  --><a href="https://www.tiktok.com/@tokiquantlab" title="TikTok · TokiQuantLab"><img src="https://raw.githubusercontent.com/TokiQuantLab/TokiQuantLab/main/assets/social/tiktok.svg" alt="TikTok" align="middle" width="42" height="56"></a>&#8288;<!--
+  --><a href="https://www.instagram.com/tokiquantlab2/" title="Instagram · @tokiquantlab2"><img src="https://raw.githubusercontent.com/TokiQuantLab/TokiQuantLab/main/assets/social/instagram.svg" alt="Instagram" align="middle" width="42" height="56"></a><!--
+  --><a href="https://www.threads.com/@tokiquantlab2" title="Threads · @tokiquantlab2"><img src="https://raw.githubusercontent.com/TokiQuantLab/TokiQuantLab/main/assets/social/threads.svg" alt="Threads" align="middle" width="42" height="56"></a>&#8288;<!--
+  --><a href="https://www.facebook.com/tokiquantlab2/" title="Facebook · @tokiquantlab2"><img src="https://raw.githubusercontent.com/TokiQuantLab/TokiQuantLab/main/assets/social/facebook.svg" alt="Facebook" align="middle" width="42" height="56"></a>&#8288;<!--
+  --><a href="https://www.linkedin.com/in/tokiquantlab/" title="LinkedIn · TokiQuantLab"><img src="https://raw.githubusercontent.com/TokiQuantLab/TokiQuantLab/main/assets/social/linkedin.svg" alt="LinkedIn" align="middle" width="42" height="56"></a>&#8288;<!--
+  --><a href="https://substack.com/@tokiquantlab" title="Substack · TokiQuantLab"><img src="https://raw.githubusercontent.com/TokiQuantLab/TokiQuantLab/main/assets/social/substack.svg" alt="Substack" align="middle" width="42" height="56"></a>
+</p>
+
+<p align="center"><sub>点击视频号或公众号图标，用微信扫描打开的关注码。</sub></p>
