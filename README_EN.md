@@ -90,3 +90,4 @@ Scan the WeChat QR code below if you’d like to learn more, share feedback, or 
 ## Related Projects
 
 - [TokiQuantLab EA](https://github.com/TokiQuantLab/toki-mt5-trading-assistant) — An MT5 workspace for charting, batch orders, hedging, and position management, with a demo edition for hedging-mode demo accounts.
+- [Toki Digital Human Studio](https://github.com/TokiQuantLab/toki-digital-human) — Reuse your voice and footage to turn a market briefing script into WAV narration or a talking-head video on your own workstation.

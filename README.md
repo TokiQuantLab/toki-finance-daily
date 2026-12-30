@@ -90,3 +90,4 @@ python3 -m http.server 8785 --bind 127.0.0.1 --directory artifacts/site
 ## 其他项目
 
 - [TokiQuantLab EA · MT5 交易助手](https://github.com/TokiQuantLab/toki-mt5-trading-assistant) — 在 MT5 图表上绘图、分批挂单、锁仓和管理仓位，提供对冲模式模拟账户体验版。
+- [Toki Digital Human Studio · 数字人工作室](https://github.com/TokiQuantLab/toki-digital-human) — 把日报解读写成口播稿，复用自己的声音和出镜视频，在本地生成 WAV 配音或 MP4 视频。
